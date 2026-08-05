@@ -1,0 +1,325 @@
+customer_id,full_name,email,phone,city,state,country,registration_date,customer_segment,gender
+CUST00001,Kenneth Davis,kenneth.davis@yahoo.com,,Denver,,USA,2023-12-16,Bronze,Female
+CUST00002,Mary Moore,mary.moore@yahoo.com,+1-589-561-8253,Jacksonville,,USA,13-Jul-2020,,Female
+CUST00003,Jessica Anderson,jessica.anderson@mail.com,(504) 980 8025,New York,NY,Canada,2025-02-26,,
+CUST00004,William Miller,william.miller@company.com,+1.512.682.1986,,FL,USA,2020-08-11,Silver,Male
+CUST00005,Carol Wright,carol.wright@gmail.com,+1-824-857-2625,,CA,USA,2018-08-04,Gold,Male
+CUST00006,Jennifer Nguyen,jennifer.nguyen@mail.com,981 312 4457,Philadelphia,PA,USA,2019-02-15,Bronze,Male
+CUST00007,Margaret Williams,,+1.470.776.2330,San Antonio,TX,USA,2022-08-20,Bronze,Female
+CUST00008,Mary Garcia,mary.garcia@gmail.com,+1-360-345-3847,Austin,TX,USA,14/09/2021,silver,Female
+CUST00009,Susan Anderson,susan.anderson@company.com,765 176 3564,Louisville,KY,USA,19/04/2023,Bronze,Male
+CUST00010,Steven Hill,steven.hill@yahoo.com,(202) 518-8381,Seattle,,USA,2019.02.16,Bronxe,Other
+CUST00011,Mary Scott,,(905) 708-8699,,TX,USA,2019-07-18,,Female
+CUST00012,Richard Wright,richard.wright@mail.com,,San Diego,CA,USA,2018.01.22,Silver,Male
+CUST00013,Anthony Anderson,anthony.anderson@mail.com,,Phoenix,AZ,USA,2024-03-04,Silver,Female
+CUST00014,Matk Nguyen,mark.nguyen@@mail,+1.919.980.8438,,AZ,USA,2019.10.09,Bronze,
+CUST00015,Satah Smith,sarah.smith@outlook.com,+1.272.803.4824,Chicago,IL,Canada,2022.07.25,Bronze,Female
+CUST00016,Timothy Hernandez,timothy.hernandez@company.com,+1 470 906 4241,San Jose,CA,USA,2025-04-28,Platinum,
+CUST00017,Brian Ramirez,brian.ramirez@mail.com,+1-635-217-9922,,TX,USA,2023-05-03,,
+CUST00018,Nancy Moore,nancy.moore@@@@mail,+1-430-763-3441,Denver,CO,USA,05/10/23,,Male
+CUST00019,Elizabeth Wilson,elizabeth.wilson@company.com,+1-472-946-3330,Louisville,KY,USA,2025.04.18,Bronxe,Female
+CUST00020,Timothy Perez,timothy.perez@mail.com,+1 273 161 3718,Washingron,DC,USA,2020-03-27,bronze,Female
+CUST00021,Michael Garcia,michael.garcia@company.com,,Memphis,TN,USA,03/22/21,Gold,
+CUST00022,Matthew Miller,matthew.miller@yahoo.com,6492278679,Denver,,USA,08-Aug-2021,Gold,Male
+CUST00023,Daniel Thompson,daniel.thompson@company.com,,Los Angeles,CA,USA,2021-03-15,Gold,Female
+CUST00024,Joshua Taylor,joshua.taylor@company.com,,Portland,OR,USA,2025-03-30,Platinum,Male
+CUST00025,John Robinson,john.robinson@outlook.com,7055482317,Austin,,USA,2018-08-31,silver,Male
+CUST00026,Paul Davis,paul.davis@yahoo.com,+1-812-140-8078,Louisville,,USA,2019.01.02,,Male
+CUST00027,Metthew Garcia,matthew.garcia@outlook.com,+1.952.430.5102,,TN,USA,04/25/25,Bronze,Female
+CUST00028,Emily Jackson,emily.jackson@mail.com,+1 226 193 4750,Phoenix,AZ,USA,2024-06-09,Bronze,Male
+CUST00029,Kenneth Flores,kenneth.flores@company.com,890 956 1339,,TN,USA,2020-08-09,Bronze,Male
+CUST00030,Losa Torres,,(983) 788-5415,Fort Worth,TX,USA,2024-01-01,Bronze,Male
+CUST00031,Richard Jones,richard.jones@outlook.com,+1-790-141-3870,Phoenix,AZ,UK,02/06/2018,Silver,Female
+CUST00032,John enderson,john.anderson@company.com,+1-681-631-8245,Philadeiphia,PA,USA,2019-12-19,Silver,Female
+CUST00033,Deborah Jackson,,,Philadelphia,PA,USA,08-Sep-2022,Bronze,Female
+CUST00034,Jennifer Anderson,jennifer.anderson@outlook.com,+1-850-933-9056,Las Vegas,NV,USA,2019-12-22,,Female
+CUST00035,Michael Harris,michael.harris@yahoo.com,,Louisville,KY,USA,2018-05-29,Gold,Female
+CUST00036,Sarah Robinson,sarah.robinson@outlook.com,,Nashville,TN,USA,2022-06-15,,Male
+CUST00037,Kenneth White,kenneth.white@outlook.com,+1-886-207-3634,Philadelphia,,USA,2023-07-23,Gold,Male
+CUST00038,David White,david.white@outlook.com,+1-537-521-9117,Memphis,TN,USA,02/03/20,Gld,
+CUST00039,Daniel Wilson,daniel.wilson@@mail,+1-495-778-7561,Charlotte,,USA,2021-03-31,,
+CUST00040,Kevin Moore,kevin.moore@gmail.com,(978) 663-1601,Los Angeles,CA,USA,03/06/2018,Bronze,Female
+CUST00041,Brian Jones,brian.jones@yahoo.com,+1-665-190-6153,,OH,USA,2018-02-07,,Male
+CUST00042,Joshua Hernandez,joshua.hernandez@yahoo.com,(458) 431-2899,Jacksonville,,USA,07/05/2021,,Female
+CUST00043,Paul Thomas,,,Portland,OR,USA,2024-05-15,Bronze,Male
+CUST00044,David Robinson,david.robinson@company.com,+1 201 773 9889,Memphis,TN,USA,2024-10-04,Gold,Female
+CUST00045,Matthew Moore,matthew.moore@yahoo.com,,San Diego,CA,USA,2019-03-16,gold,
+CUST00046,Kenneth Scott,kenneth.scott@yahoo.com,+1-392-630-6927,Charlotte,,USA,2021-10-04,Bronze,Male
+CUST00047,Joseph Lee,joseph.lee@gmail.com,+1 837 874 9167,Nashville,TN,USA,2021-03-11,Silver,
+CUST00048,Deborah Brown,deborah.brown@company.com,,Sam Jose,,USA,05-Feb-2023,,Male
+CUST00049,Joseph Williams,joseph.williams@company.com,+1.408.373.9998,,KY,USA,03-Nov-2025,Gold,
+CUST00050,Christopher Sanchez,christopher.sanchez@outlook.com,3343948178,Memphis,TN,USA,2024-02-04,Bronze,Male
+CUST00051,Sarah Jones,sarah.jones@mail.com,+1 915 596 2989,,NC,USA,18/11/2023,Bronze,Female
+CUST00052,Susan Torres,susan.torres@company.com,+1 229 745 4920,San Diego,CA,USA,2023-07-17,Bronze,Female
+CUST00053,Amanda Lee,amanda.lee@company.com,+1-926-262-6091,Washington,DC,USA,2019-07-04,,Female
+CUST00054,Susan Young,susan.young@gmail.com,+1-764-114-7684,San Diego,CA,USA,08/28/23,Bronze,Female
+CUST00055,Betty Robinson,betty.robinson@yahoo.com,,San Jose,CA,USA,2023-04-02,,Female
+CUST00056,Elizabeth Taylor,elizabeth.taylor@@company,+1-672-220-3522,Seattle,WA,USA,2021.01.22,Platinum,Male
+CUST00057,William Thomas,,,San Antonio,TX,USA,2020-02-29,Bronze,Male
+CUST00058,Melizsa Scott,melissa.scott@mail.com,,Jacksonvolle,,USA,2019-04-07,Gld,Male
+CUST00059,Paul Taylor,,+1-625-954-8905,Portland,OR,USA,09/16/21,,Female
+CUST00060,Melissa Nguyen,melissa.nguyen@mail.com,,Boston,MA,USA,2019-10-28,Gold,Female
+CUST00061,Margaret Nguyen,margaret.nguyen@company.com,7642487284,Charlotte,,USA,2023-02-23,Gold,Other
+CUST00062,Betty White,betty.white@company.com,3957139327,Charlotte,NC,USA,2025-04-09,Silver,
+CUST00063,Joseph Rodriguez,joseph.rodriguez@gmail.com,,Louisville,KY,USA,2020.11.19,,Male
+CUST00064,Steven Young,steven.young@outlook.com,+1-482-891-7798,San Jose,CA,USA,2020-02-02,Bronze,Male
+CUST00065,Jennifer Brown,jennifer.brown@outlook.com,(548) 906-9318,Louisville,KY,USA,2018-02-27,,Male
+CUST00066,Linda Martinez,linda.martinez@company.com,,Fort Worth,TX,UK,2021.10.12,,Male
+CUST00067,Kenneth Hernendez,kenneth.hernandez@company.com,+1-489-843-5891,Denver,CO,USA,04/23/21,Bronxe,Male
+CUST00068,Carol Ramirez,carol.ramirez@mail.com,(801) 693-9022,Denver,CO,USA,05-14-2024,Gold,Male
+CUST00069,Joshua Jones,,+1-352-557-9824,Columbus,OH,USA,2020-03-02,Platinum,Female
+CUST00070,Matthew Harris,matthew.harris@mail.com,,Philadelphia,PA,USA,2019-12-20,Platinum,Female
+CUST00071,Joshua Robinson,joshua.robinson@yahoo.com,+1 765 881 9903,San Antonio,TX,USA,2024-11-07,,Female
+CUST00072,Kimberly Taylor,kimberly.taylor@@company,,Nashville,TN,Canada,2025-03-01,,Female
+CUST00073,Emily Smith,,+1-393-814-4912,,AZ,USA,2022-07-19,Bronze,Female
+CUST00074,Carol Davis,carol.davis@outlook.com,+1-785-492-4826,Dallas,TX,USA,2022-10-18,,Male
+CUST00075,Carol Wright,carol.wright@company.com,,Los Angeles,,USA,2023-10-12,Bronze,Male
+CUST00076,Timothy Moore,timothy.moore@company.com,+1.525.862.8749,Detroit,MI,USA,2021-09-05,Bronze,Male
+CUST00077,Deborah Perez,deborah.perez@gmail.com,+1.922.930.7246,Seattle,WA,USA,2018.12.22,Bronze,
+CUST00078,Linda Jackson,,,,,USA,2022-06-30,Silver,Male
+CUST00079,Margaret Hernandez,margaret.hernandez@outlook.com,+1-707-137-3068,Washington,DC,USA,01/26/19,Bronze,Male
+CUST00080,Sandra Smith,sandra.smith@company.com,7147046439,Houston,TX,USA,2020-01-27,Bronze,Female
+CUST00081,George Taylor,george.taylor@yahoo.com,+1 302 995 8213,,NV,Canada,2019-07-30,Bronze,Female
+CUST00082,Steven Lopez,steven.lopez@company.com,+1-302-638-8486,Denver,CO,USA,2023-05-10,Silver,Male
+CUST00083,Steven Miller,steven.miller@@yahoo,+1-215-839-3361,Houston,TX,USA,2021-08-18,Bronze,Female
+CUST00084,Kenneth Martin,,+1-619-991-3529,San Jose,,USA,10-13-2020,,Female
+CUST00085,Kenneth Allen,kenneth.allen@@mail,+1-276-580-5342,Chicago,IL,USA,28/01/2018,Platinum,
+CUST00086,Joshua Gonzalez,joshua.gonzalez@gmail.com,+1 546 738 7512,Louisville,KY,USA,2020-12-04,Platinum,Female
+CUST00087,Elizabeth White,elizabeth.white@company.com,+1.865.182.6383,Philadelphia,PA,USA,2022-04-21,,Male
+CUST00088,Timothy Hernandez,timothy.hernandez@mail.com,+1.890.979.9742,Dallas,TX,USA,2020-08-22,Bronxe,Male
+CUST00089,Paul King,paul.king@@mail,+1-589-424-8994,Charlotte,NC,USA,2023-01-04,,Male
+CUST00090,James Hill,james.hill@gmail.com,+1-754-136-2121,Denver,CO,USA,2020-12-29,,Male
+CUST00091,Christopher Young,christopher.young@gmail.com,+1-440-746-5708,Phoenix,AZ,Canada,12/09/2021,,
+CUST00092,Mary Davis,mary.davis@company.com,432 864 2480,Columbus,OH,USA,21/05/2021,,Female
+CUST00093,Lisa Martin,lisa.martin@yahoo.com,+1.644.200.2646,Chicago,IL,USA,2024-07-13,Silver,Female
+CUST00094,Jessica Brown,jessica.brown@company.com,+1-654-270-5906,San Diego,CA,USA,2024-06-04,Bronze,Female
+CUST00095,Jessica Torres,jessica.torres@yahoo.com,2291476314,Charlotte,,USA,2018-02-16,Silver,
+CUST00096,Jennifer Garcia,jennifer.garcia@gmail.com,,Jacksonville,FL,USA,2020-12-07,Silver,Male
+CUST00097,George Young,george.young@outlook.com,+1 583 541 3385,New York,NY,USA,2025-05-01,Silver,Male
+CUST00098,Robert Wright,robert.wright@company.com,4506437751,Columbus,OH,USA,2022-01-12,platinum,
+CUST00099,Deborah Rodtiguez,,+1-779-798-3950,,,USA,08-25-2020,Bronxe,
+CUST00100,William Walker,william.walker@yahoo.com,+1.374.279.2293,Fort Worth,TX,USA,2018-09-12,Platinum,Male
+CUST00101,Emily Hernandez,,+1-824-991-7267,Denver,CO,USA,2019-04-30,,Female
+CUST00102,Thomes King,thomas.king@outlook.com,+1-834-799-4945,,FL,Canada,2023-03-22,,Female
+CUST00103,Joshua Ramirez,joshua.ramirez@outlook.com,709 697 3344,San Diego,,USA,2021-06-10,,Male
+CUST00104,Susam Wright,susan.wright@company.com,437 572 5161,Fort Worrh,TX,USA,2019.10.17,Bronxe,Male
+CUST00105,Timothy Gonzalez,timothy.gonzalez@outlook.com,+1-670-361-1153,,IL,USA,19/07/2022,Bronze,
+CUST00106,Amanda Martin,amanda.martin@company.com,+1-676-394-9955,Jacksonville,FL,USA,21/08/2023,Gold,Female
+CUST00107,Betty White,betty.white@outlook.com,3611758237,San Diego,CA,USA,2021-06-27,Bronze,
+CUST00108,Mark King,mark.king@gmail.com,,New York,NY,USA,2019-04-26,platinum,Male
+CUST00109,Mark Davis,mark.davis@company.com,+1-854-534-5097,Austin,TX,USA,03-01-2025,Silver,Male
+CUST00110,Jessica Anderson,,+1-667-965-5949,Houston,TX,USA,2021-04-23,Bronze,Male
+CUST00111,Robert Perez,robert.perez@mail.com,403 493 8916,Las Veges,NV,USA,14/02/2022,,Female
+CUST00112,Mary Nguyen,mary.nguyen@gmail.com,+1-309-342-7248,Datroit,,USA,2024-11-22,Bronze,Female
+CUST00113,Emily Anderson,emily.anderson@@outlook,,Ausrin,TX,USA,2020-06-23,Gold,Female
+CUST00114,Donna Anderson,donna.anderson@yahoo.com,+1.916.402.1359,Phienix,,USA,16-Jun-2020,BRONZE,Female
+CUST00115,James Jones,james.jones@gmail.com,+1-874-505-5497,Phoenix,AZ,USA,2019-07-02,Platinum,Female
+CUST00116,Amanda Brown,amanda.brown@gmail.com,208 679 1803,Los Angeles,CA,USA,2023.05.13,Silver,Female
+CUST00117,Joseph Jones,joseph.jones@gmail.com,+1-820-863-9138,San Jose,CA,USA,20/09/2019,Bronze,
+CUST00118,John Perez,john.perez@yahoo.com,4938944770,Seattle,WA,USA,2023-02-07,silver,Female
+CUST00119,Robert Allen,robert.allen@yahoo.com,8219216772,Las Vegas,NV,USA,2024-10-17,,Other
+CUST00120,Jessica Moore,jessica.moore@@gmail,+1-424-751-4115,Phoenix,,USA,11-Mar-2022,,Female
+CUST00121,Kevin Young,kevin.young@mail.com,+1-835-356-3240,Louisville,KY,Canada,2022-08-31,Silver,Female
+CUST00122,Susen Wright,susan.wright@yahoo.com,+1.843.199.1645,Las Vegas,NV,USA,02-28-2024,Gold,
+CUST00123,William Torres,william.torres@yahoo.com,,,WA,USA,2023-04-13,Bronxe,Male
+CUST00124,Andrew Walker,andrew.walker@@yahoo,234 693 6977,Charlotte,NC,USA,2024-01-11,Gold,Male
+CUST00125,Jessica Walker,jessica.walker@company.com,,Nashvilie,TN,USA,2020-06-13,Silver,Male
+CUST00126,Anthony Gonzelez,anthony.gonzalez@gmail.com,+1-502-434-7807,New York,NY,USA,2020-10-10,Bronze,Female
+CUST00127,Michael Moller,michael.miller@mail.com,+1-379-305-3165,Chicago,IL,USA,06/09/2024,Platinum,Female
+CUST00128,Kevin Ramirez,kevin.ramirez@yahoo.com,,New York,NY,USA,2018-12-02,Platinum,Male
+CUST00129,Daniel Ramirez,,,Dallas,TX,USA,23-Nov-2023,Gold,Female
+CUST00130,Anthony Robimson,anthony.robinson@outlook.com,3683638894,San Antonio,TX,USA,2023-01-04,Platinum,Male
+CUST00131,George Brown,george.brown@@outlook,+1-502-864-6549,Phoenix,,USA,2023.12.04,Bronze,Male
+CUST00132,Carol Miller,carol.miller@yahoo.com,+1 317 579 2233,Weshington,DC,USA,2022-01-21,Platinum,Female
+CUST00133,Patricia Sanchez,patricia.sanchez@mail.com,344 872 4696,Memphis,TN,USA,2018-11-16,Silver,Male
+CUST00134,George Perez,george.perez@mail.com,+1-892-841-7511,Nashville,TN,USA,2024.04.29,Silver,Female
+CUST00135,Michael Thomas,michael.thomas@gmail.com,,Denver,,USA,2019-04-05,Bronze,Male
+CUST00136,Richard Gonzalez,richard.gonzalez@yahoo.com,+1-604-114-5332,Columbus,OH,Canada,2018-09-10,Platinum,
+CUST00137,Paul Lewis,paul.lewis@outlook.com,,Houston,,USA,02-22-2024,Silver,
+CUST00138,William Ramirez,william.ramirez@gmail.com,,Louisville,,USA,2023.09.02,Bronze,Female
+CUST00139,Barbara Moire,barbara.moore@mail.com,+1-798-490-7086,San Jose,,USA,2020-04-08,,Female
+CUST00140,Sandra rhomas,sandra.thomas@gmail.com,,San Diego,CA,USA,2024-06-03,,Female
+CUST00141,Robert Lewis,robert.lewis@outlook.com,,,CA,USA,2024-01-08,Bronze,Female
+CUST00142,Emily Miller,emily.miller@mail.com,+1-824-326-2035,Houston,TX,USA,2019-09-06,Gold,Male
+CUST00143,Patricia Wright,patricia.wright@company.com,+1-850-943-8606,Los Angeles,CA,USA,2019-11-05,Bronze,Female
+CUST00144,James Garcia,james.garcia@company.com,+1-917-409-7689,San Diago,CA,USA,2021-09-05,,Female
+CUST00145,Timothy Thomas,timothy.thomas@yahoo.com,,Columbus,OH,USA,2023.11.02,Bronze,
+CUST00146,David Clark,,+1-238-411-9071,Detroit,,USA,2022.12.15,GOLD,Female
+CUST00147,Azhley Walker,ashley.walker@mail.com,,Nashville,TN,USA,04-22-2019,Gold,Female
+CUST00148,Susan Sanchez,susan.sanchez@yahoo.com,+1-750-238-7367,Charlotte,,USA,2020-04-21,Platinum,Female
+CUST00149,Patricia Hernandez,,+1-664-479-9850,Chicago,IL,USA,07-16-2024,Bronze,Female
+CUST00150,Matthew Smith,matthew.smith@@outlook,,Houston,,USA,2023.06.26,,Male
+CUST00151,Matthew Taylor,matthew.taylor@mail.com,+1-624-770-2622,Seattle,WA,USA,2019-01-08,Silver,
+CUST00152,Sendra Jackson,sandra.jackson@gmail.com,(701) 730-7686,Nashville,TN,USA,2023.09.22,Gld,
+CUST00153,Margaret Scott,margaret.scott@mail.com,+1 486 133 7070,Washington,DC,USA,2022-12-30,Silver,Female
+CUST00154,Kevin Young,kevin.young@gmail.com,+1-422-554-8285,New York,NY,USA,2018-08-16,Silver,Female
+CUST00155,Elizabeth Gonzalez,elizabeth.gonzalez@outlook.com,4419756942,Detroit,MI,USA,2023.02.01,,
+CUST00156,Charles Wilson,charles.wilson@mail.com,+1-301-802-7018,Denver,CO,USA,2019-06-25,Gold,Female
+CUST00157,Patricia Nguyen,patricia.nguyen@company.com,,Boston,MA,USA,2023-10-04,Gold,
+CUST00158,Melissa Wright,melissa.wright@outlook.com,262 507 5520,San Diego,CA,USA,29/08/2022,silver,Male
+CUST00159,Patricia Lee,patricia.lee@gmail.com,,Las Vegas,NV,USA,2023.02.15,Bronze,Female
+CUST00160,Patricia Brown,patricia.brown@mail.com,+1.293.778.4475,Phoenix,AZ,Canada,2024-04-28,Gold,Male
+CUST00161,Donna Walker,donna.walker@outlook.com,,San Jose,CA,USA,2018-08-25,Bronze,Male
+CUST00162,Steven King,steven.king@gmail.com,+1-251-905-6464,Columbus,OH,Canada,2024-04-07,Bronxe,Male
+CUST00163,David Brown,david.brown@company.com,+1-449-228-4362,New York,NY,USA,09/03/23,Bronze,Female
+CUST00164,Steven Garcia,steven.garcia@company.com,+1 270 949 4394,Nashville,TN,USA,06/16/21,Bronze,Female
+CUST00165,Barbara Jones,barbara.jones@gmail.com,,,,USA,2018-03-31,silver,Male
+CUST00166,Joshua Jones,joshua.jones@company.com,+1-536-892-3417,San Diego,CA,USA,2022-06-10,,
+CUST00167,Carol Thomas,carol.thomas@outlook.com,+1-810-102-5542,Boston,MA,USA,11-08-2020,Silver,Male
+CUST00168,Betty Davis,betty.davis@company.com,3482339850,Columbus,OH,USA,2018-01-13,Platinum,Male
+CUST00169,Andrew Thomas,,+1-456-917-3858,Philadelphia,PA,USA,2020-06-11,,Female
+CUST00170,Domna Hill,donna.hill@company.com,312 776 1422,Portland,OR,USA,2024-06-26,Silver,Male
+CUST00171,John Flires,john.flores@@yahoo,,,OR,USA,10/27/18,Gld,Male
+CUST00172,Jennifer Clark,,+1-443-702-6304,Chicago,IL,USA,2018-07-05,Silver,Female
+CUST00173,Kevin Nguyen,kevin.nguyen@outlook.com,,Denver,,USA,2022-10-02,Bronze,Female
+CUST00174,Andrew King,andrew.king@mail.com,+1.253.229.7897,Jacksonville,,USA,2021-11-12,Silver,Male
+CUST00175,Chrostopher Taylor,christopher.taylor@mail.com,,Chicago,IL,USA,2018-09-19,,Male
+CUST00176,Susan Lee,susan.lee@company.com,+1-687-559-6931,Denver,CO,USA,2024-01-26,Bronxe,Female
+CUST00177,Jessica Taylor,jessica.taylor@company.com,,Washington,DC,USA,2018-09-04,Silver,
+CUST00178,Betty Rodriguez,betty.rodriguez@company.com,(662) 615-4629,Denver,CO,USA,10-10-2018,BRONZE,Male
+CUST00179,Kevin Martin,kevin.martin@mail.com,(829) 144-9543,Denver,CO,USA,2023-04-18,,Female
+CUST00180,Sandra Lee,sandra.lee@outlook.com,+1.508.569.1510,Washington,DC,USA,2018-05-10,Bronze,Female
+CUST00181,Timothy Jones,timothy.jones@outlook.com,+1-262-590-7580,New York,NY,USA,03-21-2021,Bronze,Female
+CUST00182,James Robinson,james.robinson@yahoo.com,+1-636-802-2768,Fort Worth,,USA,08-02-2022,Bronze,Male
+CUST00183,Michelle Torres,michelle.torres@gmail.com,7028298267,Seattle,WA,USA,08-Jan-2020,Bronze,Female
+CUST00184,Michael Jones,michael.jones@outlook.com,275 182 6277,Los Angales,CA,USA,2019-07-09,Bronze,
+CUST00185,Paul Wilson,paul.wilson@company.com,+1.822.251.2076,Detroit,MI,UK,2025-03-12,Gold,Female
+CUST00186,Steven Taylor,steven.taylor@yahoo.com,,Fort Worth,TX,USA,2025-03-30,Bronze,Female
+CUST00187,William Thompson,william.thompson@company.com,,Jacksonville,FL,USA,18-Sep-2022,Bronze,
+CUST00188,Robert Thomas,robert.thomas@@mail,+1-811-643-5831,Dallas,TX,Canada,2022-03-14,,Other
+CUST00189,Lisa Jackson,lisa.jackson@@mail,6646178048,Memphis,TN,USA,2022-04-16,Bronze,Female
+CUST00190,David Lewis,david.lewis@company.com,+1-301-912-2874,New York,NY,USA,2023.01.12,Platinum,Female
+CUST00191,Paul Martin,paul.martin@outlook.com,+1-870-766-4522,Jacksonville,,USA,03/27/22,Silver,Female
+CUST00192,Michelle King,michelle.king@gmail.com,+1-640-562-4743,Chicago,IL,Canada,2022-03-19,,Female
+CUST00193,Jamez Scott,james.scott@company.com,+1-623-447-8430,Jacksonville,FL,USA,2018-11-25,Bronze,
+CUST00194,Karen Miller,karen.miller@outlook.com,+1-608-525-2557,San Diego,CA,USA,2024-01-18,BRONZE,Other
+CUST00195,William Taylor,william.taylor@@yahoo,+1.520.537.6120,,TN,USA,06-29-2019,Silver,Female
+CUST00196,Linda Miller,linda.miller@company.com,+1-881-361-7132,Porrland,OR,USA,2025-04-30,Silver,
+CUST00197,Melissa Scott,melissa.scott@yahoo.com,+1-356-803-8770,Detroit,,USA,11-25-2021,Silver,
+CUST00198,Eiizabeth Moore,elizabeth.moore@outlook.com,,,TX,USA,2019-05-01,Bronz,Male
+CUST00199,Charles Hill,charles.hill@outlook.com,+1-295-542-2582,Louisville,KY,USA,2020-01-02,Bronze,Female
+CUST00200,Susan Perez,susan.perez@outlook.com,(962) 856 7105,Boston,,USA,01-10-2024,Silver,Male
+CUST00201,Susan Taylor,susan.taylor@outlook.com,(333) 669-1982,Memphis,,USA,2022-05-29,Silver,Female
+CUST00202,Steven Young,,+1.800.675.6400,Louisville,KY,USA,07-Dec-2023,GOLD,Female
+CUST00203,Thomas Brown,thomas.brown@outlook.com,,Austin,TX,USA,2019-06-06,,Female
+CUST00204,Jennifer Ramirez,jennifer.ramirez@@mail,,Phoenix,AZ,USA,2020-07-01,Bronze,Female
+CUST00205,Sarah Williams,sarah.williams@gmail.com,+1-938-152-5712,Los Angeles,CA,USA,15-Jan-2018,Silver,Male
+CUST00206,James Perez,,(814) 419-6761,Jacksonville,FL,USA,2018-04-04,Gold,Female
+CUST00207,Deborah Rodriguez,deborah.rodriguez@yahoo.com,+1-306-691-9313,Washington,DC,UK,2021.05.07,,Female
+CUST00208,Kenneth Taylor,kenneth.taylor@gmail.com,+1.417.258.8900,Austin,TX,USA,12/03/2023,Silver,Male
+CUST00209,David Lewos,,+1-429-967-2773,Detroit,MI,USA,2024-02-09,Platinum,Female
+CUST00210,Emily Ramitez,emily.ramirez@company.com,+1-558-965-7022,Philadelphia,PA,USA,10/04/22,Bronze,Male
+CUST00211,Emily Smith,emily.smith@company.com,+1.317.880.5564,Louisville,KY,USA,12-19-2023,Silver,Male
+CUST00212,Linde Jones,linda.jones@mail.com,7873318030,Portland,OR,USA,04-03-2022,Silver,
+CUST00213,Brian Martinez,brian.martinez@yahoo.com,+1-774-885-1430,Charlotte,NC,USA,29/07/2020,Bronze,Male
+CUST00214,Paul Williams,paul.williams@company.com,+1-823-773-5381,Laz Vegas,NV,USA,2020-10-10,,Other
+CUST00215,Lisa Nguyen,lisa.nguyen@company.com,,Seattle,WA,USA,2023-03-02,Bronze,
+CUST00216,Emily Martinez,emily.martinez@company.com,,Detroit,MI,USA,2021.11.18,Bronze,Female
+CUST00217,Margaret Rodriguez,margaret.rodriguez@gmail.com,,,PA,USA,2019-09-28,,
+CUST00218,John Martin,john.martin@gmail.com,+1-385-990-3347,Phoenix,AZ,Canada,2021-02-03,,Female
+CUST00219,Lisa Willoams,lisa.williams@outlook.com,+1-779-773-7566,,IL,USA,2020.02.12,Bronze,Female
+CUST00220,Daniel Wilson,daniel.wilson@yahoo.com,+1-271-245-1502,Las Vegas,NV,USA,2019-04-08,Gold,Male
+CUST00221,Carol Thomas,carol.thomas@company.com,+1-293-864-9691,Louisville,KY,USA,2018-05-12,Bronze,
+CUST00222,Kevin Miller,kevin.miller@yahoo.com,+1-420-485-7878,,NC,USA,2025-05-28,Platinum,Male
+CUST00223,Daniel Scott,daniel.scott@@outlook,(664) 449-3578,,CA,USA,2022-09-14,,Female
+CUST00224,Anthony Flires,anthony.flores@mail.com,+1.578.419.6314,San Jose,,USA,23-Nov-2024,silver,Female
+CUST00225,Melissa Martinez,melissa.martinez@outlook.com,+1-995-681-2391,San Antonio,TX,Canada,2018-03-06,Silver,Male
+CUST00226,Jessica Hernandez,jessica.hernandez@company.com,(253) 259-3579,Los Angeles,CA,USA,2020-09-12,Silver,
+CUST00227,Barbara Clark,barbara.clark@mail.com,+1-972-732-1815,,,USA,24/04/2020,,Female
+CUST00228,Mary Lopez,mary.lopez@mail.com,+1-890-183-5458,Los Angeles,CA,USA,2018-10-03,Bronze,Female
+CUST00229,Melissa Perez,melissa.perez@outlook.com,,Austin,TX,USA,2019-02-18,Bronze,
+CUST00230,Anthony Thomas,anthony.thomas@company.com,+1-697-721-8242,Sam Jose,CA,USA,2024-08-29,Gold,Male
+CUST00231,Sarah Hernandez,sarah.hernandez@@mail,624 379 4531,Denver,CO,USA,2018.05.18,Bronze,Male
+CUST00232,Brian Miller,brian.miller@@outlook,+1-973-624-2864,Fort Worth,TX,USA,2023-01-03,Gold,Male
+CUST00233,Matthew Williams,matthew.williams@outlook.com,553 540 2816,,,USA,09-14-2024,Silver,Male
+CUST00234,Donald Anderson,donald.anderson@company.com,+1-490-794-8972,Seartle,WA,USA,19/07/2018,silver,Female
+CUST00235,Richard Robinson,richard.robinson@outlook.com,+1.739.783.6053,Dellas,TX,USA,2020-09-29,Gold,
+CUST00236,Daniel Martin,daniel.martin@outlook.com,+1 246 325 7475,,,USA,2018-07-01,,
+CUST00237,Joseph Anderson,joseph.anderson@@outlook,+1-813-156-1125,Louisville,KY,USA,06/07/2022,Silver,Male
+CUST00238,Mary Gonzalez,,+1-409-408-4460,Datroit,MI,Canada,2022-12-03,Bronze,
+CUST00239,Betty Perez,betty.perez@gmail.com,+1-985-240-5186,San Antonio,TX,USA,2020-08-17,Silver,
+CUST00240,Sarah Jones,sarah.jones@@yahoo,4964352965,San Jose,CA,USA,2024-01-20,Silver,
+CUST00241,Deborah Moore,deborah.moore@outlook.com,+1-207-609-8055,,FL,USA,2020-06-08,Silver,Female
+CUST00242,Daniel Allen,daniel.allen@gmail.com,+1-379-232-7229,Louisville,KY,USA,2018.08.20,Bronze,Male
+CUST00243,Betty Wright,betty.wright@mail.com,+1.745.820.4770,Los Angeles,CA,USA,2019-07-28,Bronze,Male
+CUST00244,Nancy Johnson,nancy.johnson@yahoo.com,+1-712-672-6802,Detroit,MI,USA,08-26-2023,Bronze,
+CUST00245,Linda Taylor,,+1-273-506-1693,Austin,TX,USA,30-Mar-2021,Gold,Female
+CUST00246,Barbara Nguyen,barbara.nguyen@yahoo.com,,Dallas,TX,USA,2020-08-17,,Male
+CUST00247,Thomas Williams,thomas.williams@company.com,+1-279-982-6129,,TX,USA,06/17/24,Platinum,
+CUST00248,Michael Hill,michael.hill@outlook.com,+1-789-539-7626,Jacksonville,FL,USA,2021.07.30,Gold,Male
+CUST00249,Margaret Thompson,margaret.thompson@mail.com,+1-926-755-7843,Columbus,OH,USA,2024-06-23,Bronze,Male
+CUST00250,George Lee,george.lee@mail.com,4962177636,Fort Worth,TX,USA,2024-09-15,Bronze,Female
+CUST00251,Margaret Hill,margaret.hill@mail.com,+1.221.432.3815,,TN,USA,2021.08.06,Gold,Female
+CUST00252,Steven Davis,steven.davis@outlook.com,,Charlotte,,USA,08-28-2020,Bronze,Female
+CUST00253,Matthew Torres,matthew.torres@gmail.com,+1-290-547-2734,Fort Worth,TX,USA,2021-05-21,Platinum,
+CUST00254,Richard Taylor,richard.taylor@yahoo.com,449 546 7560,Austin,TX,USA,10/08/2019,Bronze,
+CUST00255,John Ramirez,john.ramirez@outlook.com,+1-736-180-7484,,,USA,2025-05-28,,
+CUST00256,James King,james.king@yahoo.com,+1-517-863-6562,Seattle,WA,USA,2023-11-06,Bronze,Female
+CUST00257,Paul Gonzalez,paul.gonzalez@outlook.com,+1-426-441-3754,,NV,USA,2020-06-24,Gold,Male
+CUST00258,Lisa Ramirez,lisa.ramirez@@yahoo,,Seattle,WA,USA,2022-08-21,Bronze,Male
+CUST00259,Robert Perez,robert.perez@outlook.com,+1 743 622 4176,,,USA,05-15-2021,Gold,Male
+CUST00260,Mochelle Lee,michelle.lee@gmail.com,+1-994-457-6752,,,USA,2021-02-01,Platinum,Female
+CUST00261,Kevin Davos,kevin.davis@mail.com,944 938 3419,Dalias,TX,USA,2018-09-07,Bronze,Female
+CUST00262,George Martin,george.martin@yahoo.com,+1-441-205-3399,Chicago,IL,USA,2024-03-30,Gold,Female
+CUST00263,Steven Martin,steven.martin@@outlook,+1-462-302-3842,Memphis,TN,USA,08/20/24,Gld,Male
+CUST00264,Kevin Clark,kevin.clark@@gmail,,Columbus,OH,USA,19-Dec-2019,Bronxe,Male
+CUST00265,Christopher Sanchez,christopher.sanchez@gmail.com,+1-381-891-9095,Chicago,IL,USA,08-Jan-2025,Gld,Female
+CUST00266,Brian Jackson,brian.jackson@mail.com,+1-675-872-8354,Cilumbus,,USA,16-Oct-2022,,Male
+CUST00267,Emily Rodriguez,emily.rodriguez@outlook.com,+1-897-678-6295,Nashville,,USA,2024.03.26,Silver,
+CUST00268,Richard Clark,richard.clark@yahoo.com,+1-842-423-3473,Philadelphia,PA,USA,2023-07-24,,Female
+CUST00269,Kevin Harris,kevin.harris@company.com,+1-650-169-8682,Washington,,Canada,07-12-2018,Bronz,Male
+CUST00270,Carol Lopez,carol.lopez@gmail.com,6527465961,San Jose,CA,USA,2021-11-11,Bronze,Male
+CUST00271,Michelle Torres,michelle.torres@gmail.com,4817051920,Austin,TX,USA,2025-03-20,Bronze,Female
+CUST00272,Karen Sanchez,karen.sanchez@mail.com,560 619 2215,Houston,TX,USA,2022-04-11,silver,Male
+CUST00273,Emily Smith,emily.smith@outlook.com,+1-517-572-8404,Chicago,IL,USA,2023-11-19,,Female
+CUST00274,Karen Jackson,karen.jackson@company.com,+1-238-158-7041,Austin,TX,USA,07-29-2021,Silver,Male
+CUST00275,Susan Ramirez,susan.ramirez@company.com,,,OR,USA,2022.09.02,Silver,Female
+CUST00276,Donna Hill,donna.hill@company.com,(829) 708-9307,,CA,Canada,2022-07-31,Silver,Female
+CUST00277,Dorothy Lee,dorothy.lee@outlook.com,+1-593-573-1672,San Jose,CA,USA,2019-09-04,Silver,Male
+CUST00278,Sandra Lewis,sandra.lewis@yahoo.com,6609294084,,NC,USA,13-May-2021,Platinum,Female
+CUST00279,Mark Wilson,mark.wilson@@gmail,+1-529-719-8792,,TN,USA,22-Mar-2022,Gold,Male
+CUST00280,Steven Walker,steven.walker@outlook.com,713 254 2013,Las Vegas,NV,USA,2020-01-24,Silver,Female
+CUST00281,Melissa Hernendez,melissa.hernandez@company.com,+1-661-205-6626,Columbus,,USA,01-13-2024,Bronxe,
+CUST00282,Kevin Garkia,kevin.garcia@gmail.com,(931) 186-9266,Philadelphia,PA,Canada,04-24-2023,Platinum,Male
+CUST00283,Charles Allen,charles.allen@gmail.com,+1-861-276-1641,,NV,USA,14-Sep-2020,Gold,Female
+CUST00284,Kevin Flores,kevin.flores@company.com,+1-453-824-8172,Charlotte,NC,Canada,07/12/20,,Male
+CUST00285,Nancy Garcia,nancy.garcia@company.com,+1-649-636-9564,Jacksonville,FL,USA,05/16/21,Silver,Male
+CUST00286,Timothy Thomas,,+1-824-262-6962,Charlotte,NC,USA,08-15-2019,platinum,Female
+CUST00287,Carol Martin,carol.martin@mail.com,,Los Angeles,CA,USA,2023.03.12,Bronze,Female
+CUST00288,Joseph Gonzalez,joseph.gonzalez@gmail.com,,Memphis,,USA,2018-08-25,Bronze,Female
+CUST00289,Elizabeth Johnson,elizabeth.johnson@yahoo.com,+1-895-712-1857,Jacksonville,FL,USA,2024-04-22,Silver,
+CUST00290,John Thomas,john.thomas@yahoo.com,846 762 6482,Nashville,TN,USA,2022-08-18,Bronxe,Male
+CUST00291,Donald Flores,,+1.267.437.2548,Columbus,,USA,2022-09-03,silver,Male
+CUST00292,Deborah Jones,,,Dallas,TX,USA,2024.04.01,Silver,Female
+CUST00293,Sandra Clark,sandra.clark@gmail.com,4903583463,Detroit,MI,USA,12-11-2023,silver,Male
+CUST00294,Kenneth Torres,kenneth.torres@yahoo.com,+1-541-183-3317,Los Angeles,CA,USA,2019-07-04,,Female
+CUST00295,Richard Harris,richard.harris@gmail.com,5584177421,Chicago,,USA,2022-05-10,Platinum,
+CUST00296,Ashley Sanchez,ashley.sanchez@mail.com,+1-332-709-2388,Portland,OR,USA,2020-09-21,Bronxe,
+CUST00297,Jessica Martinez,jessica.martinez@company.com,5176727171,Detroit,MI,USA,2020-11-10,Gold,Male
+CUST00298,Dorothy Smith,dorothy.smith@mail.com,+1-858-910-6381,Fott Worth,,USA,2020-04-12,Bronxe,
+CUST00299,Timothy Miller,timothy.miller@mail.com,,,FL,USA,2021-09-14,Bronze,
+CUST00300,Deborah Remirez,,,,CO,USA,2025-04-02,BRONZE,
+CUST00007,Margaret Williams,,+1.470.776.2330,San Antonio,TX,USA,08/20/22,,Female
+CUST00100,William Walker,william.walker@yahoo.com,,,TX,USA,2018-09-12,Platinum,Male
+CUST00281,Melissa Hernendez,melissa.hernandez@company.com,+1-661-205-6626,Columbus,OH,USA,2024-01-13,Bronze,
+CUST00126,Anthony Gonzalez,anthony.gonzalez@gmail.com,(502) 434-7807,New York,NY,USA,10-Oct-2020,BRONZE,Female
+CUST00033,Deborah Jackson,,,Philadelphia,PA,USA,2022-09-08,Bronze,Female
+CUST00014,Matk Nguyen,mark.nguyen@@mail,+1.919.980.8438,,AZ,USA,2019.10.09,Bronze,
+CUST00036,Sarah Robinson,sarah.robinson@outlook.com,,Nashville,TN,USA,2022-06-15,Silver,
+CUST00117,Joseph Jones,joseph.jones@gmail.com,+1-820-863-9138,San Jose,CA,USA,20/09/2019,Bronze,Male
+CUST00148,Susan Sanchez,susan.sanchez@yahoo.com,+1-750-238-7367,Charlotte,,USA,2020-04-21,Platinum,Female
+CUST00204,Jennifer Ramirez,jennifer.ramirez@@mail,5629947929,Phoenix,AZ,USA,2020-07-01,Bronze,Female
+CUST00130,Anthiny Robimson,anthony.robinson@outlook.com,3683638894,San Antonio,TX,USA,2023-01-04,Platinum,Male
+CUST00019,Elizabeth Wilson,,+1 472 946 3330,Louisville,,USA,04/18/25,Bronxe,Female
+CUST00229,Melissa Perez,melissa.perez@outlook.com,,Austin,TX,USA,2019-02-18,Bronze,
+CUST00010,Steven Hill,steven.hill@yahoo.com,(202) 518-8381,Seattle,,USA,2019.02.16,Bronxe,Other
+CUST00058,Melizsa Scott,melissa.scott@mail.com,,Jacksonvolle,,USA,2019-04-07,Gld,Male
+CUST00061,Margaret Nguyen,margaret.nguyen@company.com,7642487284,Charlotte,,USA,2023-02-23,Gold,Other
+CUST00026,Paul Davis,paul.davis@yahoo.com,+1-812-140-8078,Louisville,,USA,2019.01.02,,Male
+CUST00064,Steven Young,steven.young@outlook.com,+1-482-891-7798,San Jose,CA,USA,2020-02-02,Bronze,Male
+CUST00094,Jessica Brown,jessica.brown@company.com,+1-654-270-5906,San Diego,CA,USA,2024-06-04,Bronze,Female
+CUST00186,Steven Taylor,steven.taylor@yahoo.com,,Fort Worth,TX,USA,2025-03-30,Bronze,Female
+CUST00261,Kevin Davos,kevin.davis@mail.com,944 938 3419,Dalias,TX,USA,2018-09-07,Bronze,Female
+CUST00047,Joseph Lee,joseph.lee@gmail.com,+1 837 874 9167,Nashville,TN,USA,2021-03-11,Silver,
+CUST00076,Timothy Moore,timothy.moore@company.com,+1.525.862.8749,Detroit,MI,USA,2021-09-05,Bronze,Male
+CUST00165,Barbara Jones,barbara.jones@gmail.com,,,,USA,2018-03-31,silver,Male

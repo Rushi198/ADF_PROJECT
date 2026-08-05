@@ -1,0 +1,262 @@
+supplier_id,supplier_name,country,city,contact_name,contact_email,rating,avg_lead_time_days,payment_terms,is_active
+SUP001,Apex Ltd,USA,New Yirk,Michael Williams,michael.williams@outlook.com,,7,Net 60,True
+SUP002,Horizon Industrias,China,Shenzhen,Ashley Allen,ashley.allen@mail.com,4.0,20,Net 15,True
+SUP003,Prime Industries,China,Shanghai,Joseph Thompson,joseph.thompson@gmail.com,2.7,28,Net 60,True
+SUP004,Prime Ltd,China,Hangzhou,Margaret Walker,margaret.walker@yahoo.com,4.1,22,Net 60,True
+SUP005,Apex Trading,China,Shenzhen,Karen Anderson,karen.anderson@outlook.com,,43,COD,True
+SUP006,Horizon Group,China,Shenzhen,Mary Brown,mary.brown@yahoo.com,3.0,29,Net 15,True
+SUP007,Apex Corp,US,New York,Mary Gonzalez,mary.gonzalez@gmail.com,4.5,14,Net 60,True
+SUP008,Horizon Industries,China,Shanghai,Paul Hill,paul.hill@yahoo.com,,9,Net 45,True
+SUP009,Global Trading,Japan,Osaka,Matthew Johnson,matthew.johnson@mail.com,4.9,5,COD,True
+SUP010,Apex Partners,USA,Houston,Emily Walker,emily.walker@mail.com,4.9,12,Net 45,True
+SUP011,Horizon Industries,USA,Houstin,Patricia Harris,patricia.harris@yahoo.com,,36,COD,False
+SUP012,Summit Partners,USA,Los Angeles,Deborah Harris,deborah.harris@gmail.com,4.9,27,COD,True
+SUP013,Apex Group,USA,Los Angeles,Brian Rodriguez,brian.rodriguez@mail.com,4.4,37,Net 15,True
+SUP014,Nova Industries,India,Hyderabad,Margaret Ramirez,margaret.ramirez@gmail.com,2.9,18,Net 15,True
+SUP015,Apex Partners,India,Bangalore,Emily Rodriguez,emily.rodriguez@mail.com,,4,Net 30,True
+SUP016,Atlas Solutions,USA,Seattle,Linda Lewis,,4.3,26,COD,True
+SUP017,Global Corp,USA,,Linda Flores,linda.flores@yahoo.com,3.1,12,Net 15,True
+SUP018,Prime Industries,USA,,Lisa Thompson,,,40,,False
+SUP019,Vertex Partners,USA,New York,Richard Perez,richard.perez@company.com,4.2,24,Net 30,True
+SUP020,Global Industries,USA,,Margaret Brown,margaret.brown@gmail.com,2.9,28,Net 60,False
+SUP021,Nova Industries,Canada,Toronto,Jessica Anderson,jessica.anderson@outlook.com,3.9,41,Net 30,True
+SUP022,Nova Partners,India,Mumbai,Jennifer Nguyen,jennifer.nguyen@yahoo.com,4.4,29,COD,True
+SUP023,Prime Solutoons,USA,,James Anderson,james.anderson@outlook.com,3.7,31,Net 30,True
+SUP024,Horizon Supplies,India,Delhi,Anthony Wright,,2.5,40,Net 15,True
+SUP025,Nova Industries,USA,Los Angeles,Andrew Williams,andrew.williams@company.com,2.5,22,Net 60,True
+SUP026,Nova Trading,Canada,Toronto,James Thomas,james.thomas@company.com,3.4,29,Net 45,True
+SUP027,Global Corp,Germany,Munich,Patricia Jones,patricia.jones@mail.com,4.8,43,Net 15,True
+SUP028,Summit Solutions,China,Shenzhen,Patricia Rodriguez,patricia.rodriguez@yahoo.com,3.1,22,Net 30,True
+SUP029,Pinnacle Industries,China,Shenzhen,Mark Lopez,mark.lopez@company.com,4.1,21,Net 15,True
+SUP030,Atlas Solutions,USA,,Charles Williams,,3.1,22,Net 45,False
+SUP031,Summit Partners,Mexico,Guadalajara,Christopher Thompson,christopher.thompson@gmail.com,3.3,37,Net 15,False
+SUP032,Summit Corp,Germany,Berlin,,joshua.thomas@gmail.com,4.6,4,Net 45,True
+SUP033,Atlas Supplies,China,Hangzhou,,charles.rodriguez@company.com,4.3,32,COD,True
+SUP034,Vertex Partners,US,Houston,Joshua Sanchez,joshua.sanchez@company.com,2.7,36,Net 30,False
+SUP035,Global Ltd,USA,Chicago,Donald Davis,donald.davis@company.com,3.6,24,Net 15,False
+SUP036,Horizon Trading,India,Bangalore,Kevin Jones,,10,5,Net 15,True
+SUP037,Nova Group,Germany,Frankfurt,Robert Taylor,robert.taylor@gmail.com,3.7,8,COD,True
+SUP038,Apex Solutions,USA,Houston,Paul Wilson,paul.wilson at yahoo .com,4.2,17,Net 45,True
+SUP039,Vertex Partners,USA,New York,Ashley Thompson,ashley.thompson@outlook.com,2.8,29,Net 30,True
+SUP040,Pinnacle Solutioms,USA,,Joseph Lewis,joseph.lewis@gmail.com,6.5,12,COD,True
+SUP041,Pinnacle Partners,Canada,Vancouver,Amanda Martin,amanda.martin at outlook .com,3.5,11,Net 15,True
+SUP042,Prime Industries,India,,Lisa Scott,lisa.scott@gmail.com,4.8,35,Net 45,True
+SUP043,Nova Solutions,Vietnam,Hanoi,Charles Thomas,charles.thomas@yahoo.com,,34,Net 60,True
+SUP044,Vertex Industries,Mexico,Mexico City,Kimberly Moore,kimberly.moore@gmail.com,2.6,8,Net 60,True
+SUP045,Pinnacle Industries,Germany,Hamburg,Christopher Wright,christopher.wright@outlook.com,,43,,True
+SUP046,Pinnacle Solutions,U.S.A.,,Steven Miller,steven.miller@yahoo.com,,38,Net 15,True
+SUP047,Apex Ltd,Germany,Berlin,Patricia Thompson,patricia.thompson@mail.com,3.5,4,Net 15,False
+SUP048,Apex Ltd,USA,Seattle,Anthony Flores,,4.4,31,Net 45,True
+SUP049,Atlas Trading,China,,Ashley Moore,,4.8,6,,True
+SUP050,Prime Trading,China,Shanghai,Jennifer Wilson,jennifer.wilson@company.com,4.9,3,Net 15,True
+SUP051,Prime Supplies,South Korea,Busan,William King,william.king@mail.com,3.9,999,,True
+SUP052,Atlas Solutions,Germany,Berlin,Joseph Martin,joseph.martin@gmail.com,3.4,0,Net 15,True
+SUP053,Prime Group,China,Hangzhou,,melissa.scott@outlook.com,4.5,27,COD,True
+SUP054,Atlas Trading,USA,Houston,Susan Davis,susan.davis@gmail.com,3.1,12,COD,True
+SUP055,Nova Supplies,South Korea,Seoul,Lisa Martinez,lisa.martinez at company .com,3.9,17,Net 45,True
+SUP056,Horizon Solutions,Canada,,John Thomas,john.thomas@gmail.com,3.4,999,Net 15,True
+SUP057,Summit Corp,USA,Los Angeles,Brian Lewis,,4.1,23,Net 30,True
+SUP058,Nova Solutions,Vietnam,,Dorothy Robinson,dorothy.robinson@outlook.com,3.1,24,Net 30,False
+SUP059,Prime Corp,USA,,Linda Johnson,linda.johnson@yahoo.com,3.0,38,Net 30,True
+SUP060,Nova Trading,China,Guangzhou,Ashley Williams,ashley.williams@mail.com,4.8,36,Net 15,True
+SUP061,Vertex Group,China,Shanghai,Sarah Moore,sarah.moore@gmail.com,2.8,32,Net 30,True
+SUP062,Apex Solutions,USA,Los Angeles,Donna Harris,,3.8,0,Net 30,False
+SUP063,Global Partners,Canada,Vancouver,Karen Garcia,,3.1,999,Net 45,True
+SUP064,Summit Ltd,China,Hangzhou,Patricia Moore,patricia.moore@yahoo.com,2.6,3,Net 30,True
+SUP065,Horizon Ltd,USA,Seattle,Michelle Harris,,2.6,-5,Net 45,True
+SUP066,Horizon Solutions,USA,Los Angeles,Ashley Johnson,ashley.johnson@company.com,2.9,9,,True
+SUP067,Summit Supplies,Germany,Hamburg,,matthew.harris@yahoo.com,4.7,11,COD,True
+SUP068,Apex Supplies,USA,Seattle,,mark.williams@yahoo.com,,38,Net 15,False
+SUP069,Global Supplies,USA,Houston,Joseph Wilson,joseph.wilson@outlook.com,good,21,Net 30,True
+SUP070,Elite Partners,India,Hyderabad,Matthew Lopez,matthew.lopez@company.com,,3,,True
+SUP071,Pinnacle Partmers,Vietnam,Hanoi,Kevin Ramirez,kevin.ramirez@yahoo.com,3.6,12,Net 15,True
+SUP072,Vertex Industries,Vietnam,Hanoi,Paul Brown,paul.brown@company.com,4.0,38,Net 30,True
+SUP073,Atlas Solutions,USA,Los Angeles,Kevin Martin,kevin.martin@yahoo.com,3.8,11,Net 30,True
+SUP074,Summit Solutions,Mexico,Guadalajara,John Wright,john.wright@company.com,4.4,44,Net 45,True
+SUP075,Summit Solutions,China,Hangzhou,Timothy Thompson,timothy.thompson@outlook.com,3.2,34,COD,True
+SUP076,Global Solutions,China,,Mary Hill,mary.hill@yahoo.com,3.4,34,,False
+SUP077,Elite Solutions,China,Shenzhen,,timothy.perez@yahoo.com,4.7,8,Net 60,True
+SUP078,Elite Solutions,India,Delhi,Thomas Nguyen,thomas.nguyen@gmail.com,4.9,40,Net 60,True
+SUP079,Vertex Industries,Germany,Hamburg,Susan Johnson,susan.johnson@mail.com,4.7,19,Net 45,True
+SUP080,Apex Corp,USA,Chicago,Nancy Flores,,3.5,12,Net 15,True
+SUP081,Prime Industries,China,Shenzhen,Margaret Ramirez,,4.5,29,Net 30,True
+SUP082,Pinnacle Trading,Mexico,Mexico City,,george.brown@company.com,3.7,37,Net 60,True
+SUP083,Atlas Solutions,China,Shenzhen,Michael Scott,michael.scott@gmail.com,3.7,23,COD,True
+SUP084,Hirizon Industries,China,,Matthew Jackson,matthew.jackson@company.com,3.0,27,Net 45,False
+SUP085,Vettex Corp,India,Chennai,Paul Robinson,paul.robinson@mail.com,4.0,30,Net 45,True
+SUP086,Prime Trading,Germany,,,margaret.torres@mail.com,,17,Net 60,True
+SUP087,Global Solutions,Canada,Montreal,George Torres,george.torres at yahoo .com,3.3,6,COD,True
+SUP088,Global Industries,Mexico,Montarrey,Deborah King,deborah.king@yahoo.com,4.6,31,Net 15,False
+SUP089,Global Trading,China,Hangzhou,Thomas Hernandez,thomas.hernandez@gmail.com,3.0,11,Net 60,True
+SUP090,Atlas Solutions,USA,Seattle,Matthew Robinson,matthew.robinson@company.com,2.7,29,Net 60,True
+SUP091,Global Industries,India,Bangalore,Melissa Thomas,melissa.thomas@outlook.com,,28,COD,True
+SUP092,Nova Partners,India,Delhi,,,,21,Net 45,False
+SUP093,Elite Corp,USA,Chicago,Sarah Moore,sarah.moore@company.com,3.8,30,Net 45,True
+SUP094,Summit Ltd,China,Hangzhou,Jennifer Thomas,jennifer.thomas@mail.com,,19,Net 30,True
+SUP095,Summit Corp,USA,Seattle,Deborah Wright,,4.5,43,COD,True
+SUP096,Apax Ltd,UK,Manchester,Charles Perez,charles.perez@outlook.com,4.6,44,Net 15,True
+SUP097,Global Ltd,China,Hangzhou,,andrew.sanchez@company.com,3.3,22,Net 60,True
+SUP098,Prime Industries,USA,Seattle,John Flores,john.flores@mail.com,4.2,42,Net 30,True
+SUP099,Global Trading,India,Chennai,Sarah White,sarah.white@yahoo.com,4.4,41,Net 15,True
+SUP100,Prime Group,Germany,Berlin,Sarah Taylor,,4.1,25,Net 45,True
+SUP101,Atlas Trading,China,Shanghai,Dorothy Hill,dorothy.hill@yahoo.com,2.9,34,Net 30,True
+SUP102,Prime Industries,USA,New York,James Davis,,4.7,35,COD,True
+SUP103,Horizon Ltd,USA,Los Angeles,Karen Torres,karen.torres@company.com,3.8,7,Net 30,True
+SUP104,Elite Trading,Japan,,Kevin Lee,kevin.lee@company.com,3.2,36,Net 30,True
+SUP105,Prime Group,China,,Thomas Lopez,thomas.lopez@company.com,3.6,42,Net 15,True
+SUP106,Vertex Corp,USA,,Mark Robinson,mark.robinson at mail .com,2.6,13,Net 30,True
+SUP107,Apex Trading,USA,Houston,Mary Lewis,mary.lewis@outlook.com,2.8,5,COD,True
+SUP108,Nova Supplies,India,Chennai,James Robinson,james.robinson@mail.com,,35,Net 15,True
+SUP109,Apex Trading,India,Bangalore,,,2.5,13,Net 30,True
+SUP110,Nova Trading,Japan,Tokyo,Donald Scott,donald.scott@outlook.com,3.5,18,COD,False
+SUP111,Summit Solutions,UK,Birmingham,,susan.clark@gmail.com,3.8,20,Net 45,True
+SUP112,Apex Partners,Canada,Toronto,Patricia Nguyen,patricia.nguyen@yahoo.com,2.6,32,Net 60,False
+SUP113,Nova Industries,USA,New York,Jennifer Moore,jennifer.moore at gmail .com,4.9,12,Net 30,False
+SUP114,Elite Ltd,Japan,Tokyo,Michelle Scott,michelle.scott@outlook.com,3.1,20,Net 30,True
+SUP115,Global ondustries,China,Shenzhen,Christopher Jones,christopher.jones@company.com,3.3,40,Net 60,True
+SUP116,Atlas Supplies,China,Shenzhen,Mark Lopez,mark.lopez@company.com,3.3,21,Net 45,True
+SUP117,Prime Partners,India,Mumbai,Thomas Moore,thomas.moore@outlook.com,3.1,38,Net 15,True
+SUP118,Vertex Group,Japan,Tokyo,Thomas Young,thomas.young@yahoo.com,,15,,True
+SUP119,Atlas Supplias,USA,Seattle,William Anderson,william.anderson@company.com,4.3,5,Net 60,True
+SUP120,Elote Ltd,USA,Chicago,Kenneth Lopez,kenneth.lopez@gmail.com,4.9,12,COD,True
+SUP121,Prime Corp,India,,Elizabeth Flores,,,40,Net 45,True
+SUP122,Atlas Supplies,Germany,Berlin,Dorothy Brown,dorothy.brown@company.com,4.2,3,,True
+SUP123,Pinnacle Supplies,Mexico,Monterrey,Joseph Davis,joseph.davis@outlook.com,4.4,29,COD,True
+SUP124,Pinnacle Industries,USA,New York,Dorothy Williams,,4.6,10,Net 60,True
+SUP125,Summit Partners,Vietnam,Ho Chi Minh,Barbara Allen,barbara.allen@outlook.com,3.6,44,Net 15,False
+SUP126,Prime Corp,India,Bangalore,Mark Nguyen,mark.nguyen@company.com,3.3,19,Net 30,True
+SUP127,Global Partners,Vietnam,,Christopher Williams,christopher.williams@yahoo.com,,11,Net 60,True
+SUP128,Elite Corp,China,Shanghai,Emily Anderson,,4.3,8,Net 30,True
+SUP129,Prime Indusrries,USA,Los Angeles,Patricia Taylor,patricia.taylor@company.com,4.5,27,Net 15,True
+SUP130,Horizon Ltd,USA,Chicago,Thomas Johnson,thomas.johnson@mail.com,3.0,41,Net 30,True
+SUP131,Nova Corp,Japan,Tokyo,Carol Thompson,carol.thompson at company .com,3.4,30,Net 15,True
+SUP132,Prime Partners,USA,,Paul Williams,paul.williams@yahoo.com,good,35,COD,True
+SUP133,Pinnacle Ltd,Germany,Frankfurt,Joshua Thomas,joshua.thomas at gmail .com,4.5,39,Net 60,True
+SUP134,Nova Group,India,Delhi,Daniel Miller,daniel.miller@outlook.com,5.0,11,Net 15,True
+SUP135,Apex Solutions,USA,Seattle,Robert Allen,robert.allen@outlook.com,4.4,20,Net 45,True
+SUP136,Summit Ltd,India,Hyderabad,,mark.davis@mail.com,3.5,23,COD,True
+SUP137,Elite Corp,USA,Los Angeles,Steven Jones,steven.jones@yahoo.com,4.0,4,Net 45,True
+SUP138,Horizon Solutions,China,Beijing,Jessica Wilson,jessica.wilson@company.com,4.2,40,COD,True
+SUP139,Prime Ltd,USA,Chicago,Christopher Torres,christopher.torres@gmail.com,2.7,42,COD,True
+SUP140,Elite Corp,USA,Houston,Lisa Clark,lisa.clark@mail.com,,38,Net 45,True
+SUP141,Nova Solutions,China,Shenzhen,Robert Ramirez,robert.ramirez@outlook.com,4.3,39,Net 60,True
+SUP142,Nova Solutions,USA,Chicago,,charles.martinez@outlook.com,2.9,17,Net 30,False
+SUP143,Atlas Ltd,Mexico,Mexico City,Mary Lee,mary.lee@outlook.com,4.5,30,Net 60,True
+SUP144,Vertex Trading,USA,,Joshua White,joshua.white@company.com,4.0,20,Net 60,True
+SUP145,Atlas Solutions,China,,Nancy Clark,,4.9,36,,True
+SUP146,Apex Corp,USA,Houston,Dorothy White,dorothy.white@company.com,2.6,24,,True
+SUP147,Atlas Partners,China,Hangzhou,Donald Jackson,donald.jackson@company.com,3.2,0,Net 30,True
+SUP148,Vertex Trading,Mexico,Mexico City,Michelle Johnson,michelle.johnson@company.com,4.0,15,Net 15,True
+SUP149,Nova Industries,USA,New York,David White,david.white@outlook.com,3.2,6,Net 30,True
+SUP150,Global Ltd,USA,,,john.jackson@gmail.com,4.3,24,,True
+SUP151,Atlas Solutions,Canada,Toronto,Elizabeth Nguyen,elizabeth.nguyen@outlook.com,4.4,9,Net 45,True
+SUP152,Horizon Partners,Vietnam,Da Nang,Mary Miller,mary.miller@company.com,2.8,26,Net 30,True
+SUP153,Apex Supplies,India,Mumbai,Joshua Wilson,joshua.wilson@yahoo.com,3.8,6,Net 45,True
+SUP154,Prime Industries,South Korea,,Christopher Allen,christopher.allen@outlook.com,3.8,30,Net 15,True
+SUP155,Vertex Solutions,India,Mumbai,Amanda Allen,amanda.allen@gmail.com,,17,Net 15,True
+SUP156,Elite Partners,South Korea,Seoul,Donna Thompson,donna.thompson@outlook.com,4.8,3,Net 60,True
+SUP157,Summit Trading,Germany,Berlin,Susan Harris,susan.harris@company.com,4.6,5,COD,True
+SUP158,Summit Partners,USA,Chicago,Donna Williams,,4.2,16,Net 60,False
+SUP159,Vertex Industries,Vietnam,Ho Chi Minh,Kevin Martinez,kevin.martinez@yahoo.com,4.3,40,Net 60,True
+SUP160,Vertex Trading,China,Hangzhou,Matthew Garcia,matthew.garcia@mail.com,3.7,3,COD,True
+SUP161,Global Partners,Japan,Nagoya,,robert.anderson@yahoo.com,4.8,40,,False
+SUP162,Global Partners,USA,New York,Andrew Allen,andrew.allen@mail.com,4.2,40,Net 60,True
+SUP163,Summit Group,USA,Chicago,Andrew Scott,andrew.scott@yahoo.com,good,23,Net 45,True
+SUP164,Atlas Partners,Japan,Tokyo,George Clark,george.clark@gmail.com,4.7,31,Net 60,True
+SUP165,Summit Trading,USA,Seattle,,paul.davis@mail.com,3.2,7,Net 30,True
+SUP166,Apex Ltd,Germany,Frankfurt,,kimberly.brown@mail.com,4.5,12,COD,False
+SUP167,Atlas Corp,CHINA,Beijing,Joshua Walker,joshua.walker@outlook.com,3.0,30,,True
+SUP168,Pinnacle Corp,China,Beijing,Kevin King,kevin.king@yahoo.com,3.4,23,Net 30,True
+SUP169,Prime Ltd,Canada,Montreal,Kimberly Lewis,kimberly.lewis@mail.com,3.3,9,COD,True
+SUP170,Atlas Trading,Canada,Vancouver,Christopher Moore,christopher.moore@mail.com,4.9,5,Net 60,True
+SUP171,Atlas Solutions,Japan,Nagoya,Richard Torres,richard.torres@gmail.com,4.6,22,Net 30,False
+SUP172,Apex Partners,India,Bangalore,Charles Thomas,charles.thomas@gmail.com,6.5,21,Net 15,True
+SUP173,Vertex Corp,USA,Chicago,,nancy.thomas@company.com,4.3,37,Net 15,False
+SUP174,Summit Supplies,China,Hangzhou,Deborah White,,3.9,6,COD,True
+SUP175,Nova Group,Canada,Montreal,Joseph Robinson,joseph.robinson@outlook.com,4.9,999,Net 60,True
+SUP176,Global Ltd,Mexico,,Christopher Davis,christopher.davis@outlook.com,3.7,3,Net 30,True
+SUP177,Apex Trading,USA,New York,,brian.thomas@mail.com,3.5,6,Net 45,True
+SUP178,Prime Group,Vietnam,Ho Chi Minh,Mark Clark,mark.clark@gmail.com,2.9,14,COD,True
+SUP179,Elite Partners,USA,Houston,Lisa Garcia,lisa.garcia@gmail.com,4.5,29,Net 30,True
+SUP180,Atlas Solutions,China,Shemzhen,Daniel Scott,daniel.scott@mail.com,4.3,44,Net 45,True
+SUP181,Summit Supplies,USA,New York,Steven Jones,steven.jones@yahoo.com,3.5,25,Net 45,True
+SUP182,Horizon Supplies,CHINA,,,lisa.walker@outlook.com,2.6,27,COD,True
+SUP183,Atlas Supplies,USA,New York,Joshua Anderson,joshua.anderson@mail.com,4.6,23,Net 60,True
+SUP184,Nova Ltd,Japan,Tokyo,Mark Clark,mark.clark@yahoo.com,2.5,26,Net 15,True
+SUP185,Elite Solutions,China,Hangzhou,Joseph Torres,,4.3,27,COD,True
+SUP186,Global Supplies,USA,Chicago,William Wright,william.wright@mail.com,4.9,34,Net 45,True
+SUP187,Vertex Supplies,Vietnam,,Jessica Clark,jessica.clark@company.com,3.6,34,Net 45,True
+SUP188,Prime Group,Mexico,Mexico City,Carol Nguyen,carol.nguyen@yahoo.com,3.1,7,Net 30,True
+SUP189,Prime Solutions,USA,Houston,Kevin Rodriguez,kevin.rodriguez@outlook.com,4.3,38,Net 60,True
+SUP190,Horizon Ltd,India,Delhi,Joshua Taylor,joshua.taylor@yahoo.com,4.5,44,,True
+SUP191,Vertex Partners,Germany,Berlin,Charles Perez,charles.perez at outlook .com,3.9,44,Net 45,True
+SUP192,Apex Trading,India,Hyderabad,Christopher Davis,christopher.davis@outlook.com,4.9,41,Net 30,True
+SUP193,Pinnacle Partners,Germany,Hamburg,Jennifer Clark,jennifer.clark@company.com,2.6,18,Net 60,True
+SUP194,Nova Supplies,China,Shanghai,Anthony Allen,anthony.allen@yahoo.com,3.8,35,,False
+SUP195,Apex Ltd,China,Beijing,Elizabeth Torres,,4.3,23,Net 15,True
+SUP196,Nova Group,China,,Ashley Gonzalez,ashley.gonzalez@yahoo.com,,11,,True
+SUP197,Prime Partners,South Korea,Busan,Barbara Robinson,barbara.robinson@gmail.com,2.9,8,Net 45,True
+SUP198,Atlas Trading,China,Shenzhen,,james.hernandez@gmail.com,4.5,37,Net 45,True
+SUP199,Global Corp,Japan,Nagoya,Linda Clark,linda.clark at gmail .com,3.9,41,Net 15,True
+SUP200,Global Supplies,US,,Thomas Scott,,3.5,24,,True
+SUP201,Elite Trading,Vietnam,Hanoi,Amanda Walker,amanda.walker@gmail.com,2.8,43,Net 60,True
+SUP202,Vertex Solutions,USA,Los Angeles,Melissa Miller,melissa.miller at mail .com,0,7,COD,True
+SUP203,Summit Industries,USA,Chicego,William Williams,,2.9,44,COD,True
+SUP204,Prime Corp,Canada,Toronto,Margaret Johnson,margaret.johnson at company .com,3.3,25,Net 60,True
+SUP205,Vertex Supplies,Vietnam,Da Nang,,brian.hernandez@gmail.com,3.2,19,Net 45,True
+SUP206,Global Ltd,India,Hyderabad,Robert Rodriguez,robert.rodriguez@yahoo.com,4.7,14,COD,True
+SUP207,Global Trading,China,Beijing,Steven King,steven.king@outlook.com,4.2,25,Net 60,True
+SUP208,Global Ltd,India,Hyderabad,Matthew Ramirez,matthew.ramirez@outlook.com,,18,,True
+SUP209,Prime Ltd,Canada,Montreal,Daniel Rodriguez,daniel.rodriguez@gmail.com,3.1,5,Net 15,True
+SUP210,Vertex Solutions,Canada,Montreal,Betty Scott,betty.scott@yahoo.com,4.1,32,Net 30,True
+SUP211,Horizon Industries,USA,,Jessica Jackson,jessica.jackson@yahoo.com,3.9,24,COD,True
+SUP212,Elite Group,Mexico,Guadalajara,Linda Perez,linda.perez@gmail.com,4.6,11,Net 15,True
+SUP213,Prime Industries,USA,Seattle,Nancy Nguyen,nancy.nguyen@outlook.com,4.8,31,COD,True
+SUP214,Vertex Industries,Germany,Berlin,Joshua Flores,joshua.flores@gmail.com,2.5,39,Net 15,True
+SUP215,Atlas Solutions,China,Hangzhou,,michael.williams@company.com,4.2,25,Net 30,True
+SUP216,Nova Trading,Vietnam,Da Nang,Robert Thompson,robert.thompson@company.com,2.6,15,COD,True
+SUP217,Pinnacle Corp,India,Mumbai,Mark Clark,mark.clark@yahoo.com,3.9,34,COD,True
+SUP218,Atlas Group,Mexico,Monterrey,Kenneth Lewis,kenneth.lewis@outlook.com,3.2,25,Net 15,False
+SUP219,Nova Ltd,USA,Houston,Melissa Ramirez,,3.3,19,Net 30,True
+SUP220,Vertex Group,USA,,,charles.walker@gmail.com,,42,Net 60,True
+SUP221,Summit Trading,UK,Birmingham,Brian Rodriguez,brian.rodriguez@gmail.com,4.1,23,COD,True
+SUP222,Horizon Ltd,USA,New York,George Lopez,george.lopez@mail.com,3.3,4,COD,True
+SUP223,Prime Partners,India,Mumbai,,george.nguyen@company.com,4.3,39,COD,False
+SUP224,Pinnacle Corp,Mexico,Guadalajara,Steven Garcia,,3.5,8,Net 30,True
+SUP225,Summit Trading,India,Chennai,Elizabeth Smith,elizabeth.smith@gmail.com,,-5,Net 45,True
+SUP226,Prime Group,Germany,Hamburg,Donna Nguyen,donna.nguyen@mail.com,4.5,32,Net 30,True
+SUP227,Global Corp,Canada,Toronto,Lisa Robinson,lisa.robinson@mail.com,3.2,24,Net 45,True
+SUP228,Global Corp,USA,Chicago,Matthew Lee,matthew.lee@yahoo.com,3.6,35,Net 30,False
+SUP229,Nova Solutions,India,Mumbai,Mark Lopez,mark.lopez@gmail.com,4.2,32,Net 15,True
+SUP230,Summit Group,India,Delhi,Steven Nguyen,steven.nguyen@mail.com,3.3,19,COD,True
+SUP231,Prime Partners,Germany,Munich,Sarah Miller,sarah.miller@company.com,2.6,34,Net 60,False
+SUP232,Summit Partners,Germany,Hamburg,,joseph.martin@yahoo.com,3.4,44,Net 45,True
+SUP233,Horizon Group,India,,Ashley Perez,ashley.perez@mail.com,4.9,-5,Net 60,True
+SUP234,Elite Treding,India,Delhi,Patricia Torres,patricia.torres@outlook.com,4.1,12,Net 45,True
+SUP235,Elite Corp,South Korea,Busan,Kimberly King,kimberly.king@outlook.com,4.2,38,COD,True
+SUP236,Vertex Solutions,USA,New York,Donna Allen,donna.allen@company.com,4.1,36,COD,False
+SUP237,Nova Corp,Canada,Montreal,Margaret Jackson,margaret.jackson@mail.com,3.0,11,Net 60,True
+SUP238,Apex Corp,India,Hyderabad,Christopher Harris,christopher.harris@gmail.com,3.5,44,COD,True
+SUP239,Prime Ltd,USA,New York,Christopher Lopez,christopher.lopez@outlook.com,4.4,30,Net 45,True
+SUP240,Apex Industries,India,Bangalore,Elizabeth Williams,elizabeth.williams@outlook.com,2.8,13,Net 45,False
+SUP241,Horizon Trading,Germany,Berlin,Melissa Wilson,,3.2,16,Net 30,True
+SUP242,Elite Group,Japan,Oseka,Margaret King,margaret.king@yahoo.com,-1,41,Net 45,True
+SUP243,Prime Trading,Mexico,Monterrey,Sarah Torres,sarah.torres@gmail.com,3.6,21,COD,True
+SUP244,Summit Supplies,India,Hyderabad,Michelle Lee,michelle.lee@outlook.com,,17,Net 60,True
+SUP245,Nova Industries,USA,New York,Michael Thompson,michael.thompson@mail.com,2.7,30,Net 30,True
+SUP246,Horizon Supplies,USA,Seattle,Charles Hernandez,charles.hernandez@company.com,3.8,26,COD,True
+SUP247,Nova Group,USA,Houston,Linda Jackson,linda.jackson@company.com,2.9,10,Net 15,True
+SUP248,Vertex Ltd,Canada,Toronto,Sarah Young,sarah.young@outlook.com,4.9,11,COD,True
+SUP249,Prime Trading,India,Bangalore,Mark Anderson,mark.anderson@company.com,2.8,35,Net 30,True
+SUP250,Vertex Solutions,USA,New York,David Jackson,david.jackson@gmail.com,3.5,35,Net 30,True
+SUP143,Atlas Ltd,Mexico,Mexico City,Mary Lee,mary.lee@outlook.com,4.5,30,Net 60,True
+SUP007,Apex Corp,US,New York,Mary Gonzalez,mary.gonzalez@gmail.com,4.5,14,Net 60,True
+SUP098,Prime Industries,USA,Seattle,John Flores,john.flores@mail.com,4.2,42,Net 30,True
+SUP061,Vertex Group,China,Shanghai,Sarah Moore,sarah.moore@gmail.com,2.8,32,Net 30,True
+SUP113,Nova Industries,USA,New York,Jennifer Moore,jennifer.moore at gmail .com,4.9,12,Net 30,False
+SUP182,Horizon Supplies,CHINA,,,lisa.walker@outlook.com,2.6,27,COD,True
+SUP198,Atlas Trading,China,Shenzhen,,james.hernandez@gmail.com,4.5,37,Net 45,True
+SUP185,Elite Solutions,China,Hangzhou,Joseph Torres,,4.3,27,COD,True
+SUP010,Apex Partners,USA,Houston,Emily Walker,emily.walker@mail.com,4.9,12,Net 45,True
+SUP105,Prime Group,China,,Thomas Lopez,thomas.lopez@company.com,3.6,42,Net 15,True
+SUP201,Elite Trading,Vietnam,Hanoi,Amanda Walker,amanda.walker@gmail.com,2.8,43,Net 60,True
